@@ -52,7 +52,7 @@ const registerUser = async (req, res) => {
   }
 };
 
-// @desc    Authenticate a user (Login)
+// @desc    Authenticate a user (Login) - YE FUNCTION IMPORTANT HAI
 // @route   POST /api/auth/login
 // @access  Public
 const loginUser = async (req, res) => {
@@ -70,6 +70,8 @@ const loginUser = async (req, res) => {
         role: user.role,
         phone: user.phone,
         room: user.room,
+        course: user.course,
+        year: user.year,
         token: generateToken(user._id),
       });
     } else {
@@ -131,7 +133,7 @@ const createAdmin = async (req, res) => {
 
 module.exports = {
   registerUser,
-  loginUser,
+  loginUser,  // ← Ye export MUST exist
   getMe,
   createAdmin,
 };

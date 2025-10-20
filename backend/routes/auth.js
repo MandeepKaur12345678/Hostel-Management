@@ -10,7 +10,7 @@ const { protect } = require('../middleware/auth');
 
 // Public routes
 router.post('/register', registerUser);
-router.post('/login', loginUser);
+router.post('/login', loginUser);  // ← Ye line MUST exist
 router.post('/create-admin', createAdmin); // Temporary route for admin creation
 
 // Protected routes
